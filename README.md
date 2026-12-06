@@ -14,6 +14,9 @@ SegmentLens2 is a statistically controlled quality gate for single-label classif
 - Returns CI exit codes: `0` pass, `1` release gate failed, `2` invalid input or configuration.
 - Returns `NEEDS_EVIDENCE` with a ranked targeted-label plan when metrics are inconclusive rather than pretending a small sample is a pass.
 
+## LIVE DEMO
+https://segmentlens2.streamlit.app/
+
 ## Input CSV
 
 Required columns are `id`, `y_true`, and `candidate_prediction`. Add `baseline_prediction` to enable comparative regression analysis. Optional columns are `segment` and `candidate_confidence` (a value from 0 to 1).
