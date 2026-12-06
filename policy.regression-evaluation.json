@@ -1,0 +1,12 @@
+{
+  "version": "2026.1-regression-evaluation",
+  "min_recall": 0.0,
+  "min_precision": 0.0,
+  "min_f1": 0.0,
+  "min_support": 30,
+  "regression_margin": 0.02,
+  "alpha": 0.05,
+  "correction": "holm",
+  "bootstrap_samples": 200,
+  "random_seed": 2026
+}

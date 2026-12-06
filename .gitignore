@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.egg-info/
+segmentlens-audit.json
+segmentlens-audit.html
+data/
+*.sqlite
+runtime/

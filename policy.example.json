@@ -1,0 +1,14 @@
+{
+  "version": "2026.1",
+  "min_recall": 0.8,
+  "min_precision": 0.7,
+  "min_f1": 0.75,
+  "min_support": 30,
+  "regression_margin": 0.02,
+  "alpha": 0.05,
+  "correction": "holm",
+  "max_blocking_findings": 0,
+  "critical_classes": [],
+  "bootstrap_samples": 2000,
+  "random_seed": 2026
+}
